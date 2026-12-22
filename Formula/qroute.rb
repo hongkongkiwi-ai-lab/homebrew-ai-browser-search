@@ -9,6 +9,11 @@ class Qroute < Formula
     strategy :github_latest
   end
 
+  head do
+    url "https://github.com/hongkongkiwi-ai-lab/ai-browser-search.git", branch: "main"
+    depends_on "rust" => :build
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/hongkongkiwi-ai-lab/ai-browser-search/releases/download/v0.1.0/qroute-v0.1.0-aarch64-apple-darwin.tar.gz"
@@ -37,11 +42,6 @@ class Qroute < Formula
     else
       bin.install "qroute"
     end
-  end
-
-  head do
-    url "https://github.com/hongkongkiwi-ai-lab/ai-browser-search.git", branch: "main"
-    depends_on "rust" => :build
   end
 
   def caveats
