@@ -1,30 +1,28 @@
 # Homebrew Tap for `qroute`
 
-[![Auto-Update Formula](https://github.com/hongkongkiwi-ai-lab/homebrew-qroute/actions/workflows/auto-update.yml/badge.svg)](https://github.com/hongkongkiwi-ai-lab/homebrew-qroute/actions/workflows/auto-update.yml)
-[![Formula CI](https://github.com/hongkongkiwi-ai-lab/homebrew-qroute/actions/workflows/test-formula.yml/badge.svg)](https://github.com/hongkongkiwi-ai-lab/homebrew-qroute/actions/workflows/test-formula.yml)
+[![Auto-Update Formula](https://github.com/hongkongkiwi-ai-lab/homebrew-ai-browser-search/actions/workflows/auto-update.yml/badge.svg)](https://github.com/hongkongkiwi-ai-lab/homebrew-ai-browser-search/actions/workflows/auto-update.yml)
+[![Formula CI](https://github.com/hongkongkiwi-ai-lab/homebrew-ai-browser-search/actions/workflows/test-formula.yml/badge.svg)](https://github.com/hongkongkiwi-ai-lab/homebrew-ai-browser-search/actions/workflows/test-formula.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0e9488.svg)](https://github.com/hongkongkiwi-ai-lab/ai-browser-search/blob/main/LICENSE)
 
 Official Homebrew tap for [`hongkongkiwi-ai-lab/ai-browser-search`](https://github.com/hongkongkiwi-ai-lab/ai-browser-search) — a zero-hosting single-binary local smart search router with deterministic rules, local semantic matching, privacy firewall, and optional ultra-fast LLM fallback.
 
 ## Installation
 
-Until the first tagged release (`v0.1.0`) is published, install from `main` using `--HEAD`:
-
 ```bash
-brew install --HEAD hongkongkiwi-ai-lab/qroute/qroute
-```
-
-Once a release is published:
-
-```bash
-brew tap hongkongkiwi-ai-lab/qroute
+brew tap hongkongkiwi-ai-lab/ai-browser-search
 brew install qroute
 ```
 
 Or in a single command:
 
 ```bash
-brew install hongkongkiwi-ai-lab/qroute/qroute
+brew install hongkongkiwi-ai-lab/ai-browser-search/qroute
+```
+
+To install from `main` using `--HEAD`:
+
+```bash
+brew install --HEAD hongkongkiwi-ai-lab/ai-browser-search/qroute
 ```
 
 ### Upgrade & Uninstall
@@ -67,7 +65,7 @@ This tap stays synchronized with releases from [`hongkongkiwi-ai-lab/ai-browser-
 4. `scripts/update-formula.rb` fetches release metadata + `SHA256SUMS`, renders `Formula/qroute.rb` for all 4 macOS/Linux targets, verifies Ruby syntax (`ruby -c`), and pushes to `main` (verified by `test-formula.yml`).
 
 - **Zero-config**: `auto-update.yml` polls every 6 hours using GitHub's built-in `GITHUB_TOKEN`.
-- **Instant on release (optional)**: Add a fine-grained PAT with `contents: write` on `hongkongkiwi-ai-lab/homebrew-qroute` as repository secret `HOMEBREW_TAP_TOKEN` in `hongkongkiwi-ai-lab/ai-browser-search`.
+- **Instant on release (optional)**: Add a fine-grained PAT with `contents: write` on `hongkongkiwi-ai-lab/homebrew-ai-browser-search` as repository secret `HOMEBREW_TAP_TOKEN` in `hongkongkiwi-ai-lab/ai-browser-search`.
 - **Manual sync**: Run `ruby scripts/update-formula.rb [tag]` or trigger **Auto-update Formula from qroute Releases** from the Actions tab.
 
 ## License

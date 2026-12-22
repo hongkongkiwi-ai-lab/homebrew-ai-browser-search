@@ -41,9 +41,9 @@ jobs:
 
       - name: Tap local repo and run brew style / formula load check
         run: |
-          TAP_DIR="$(brew --repository)/Library/Taps/hongkongkiwi-ai-lab/homebrew-qroute"
+          TAP_DIR="$(brew --repository)/Library/Taps/hongkongkiwi-ai-lab/homebrew-ai-browser-search"
           mkdir -p "$(dirname "$TAP_DIR")"
           ln -sfn "$GITHUB_WORKSPACE" "$TAP_DIR"
-          brew trust hongkongkiwi-ai-lab/qroute || true
-          brew info hongkongkiwi-ai-lab/qroute/qroute
-          brew style hongkongkiwi-ai-lab/qroute/qroute
+          brew trust hongkongkiwi-ai-lab/ai-browser-search || true
+          brew info hongkongkiwi-ai-lab/ai-browser-search/qroute
+          brew style hongkongkiwi-ai-lab/ai-browser-search/qroute

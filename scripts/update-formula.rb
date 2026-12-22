@@ -24,7 +24,7 @@ def http_get(url, redirects = 5)
 
   uri = URI.parse(url)
   req = Net::HTTP::Get.new(uri)
-  req["User-Agent"] = "homebrew-qroute-updater"
+  req["User-Agent"] = "homebrew-ai-browser-search-updater"
   req["Accept"] = "application/vnd.github+json"
   if (token = ENV["GITHUB_TOKEN"]) && !token.empty? && uri.host == "api.github.com"
     req["Authorization"] = "Bearer #{token}"
